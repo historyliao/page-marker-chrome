@@ -1,5 +1,7 @@
 # 页面标记 — Chrome 扩展
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 给网站页面留一个一眼能认出的标记：**页面右侧的彩色书签 + 带首字的彩色标签页图标**。标签再多、标题再窄，也能通过页面里的书签看到自己写的文字。
 
 ![页面标记弹窗预览](docs/popup.png)
@@ -26,7 +28,7 @@
 2. 点击“加载已解压的扩展程序”，选择本目录下的 **`src`** 文件夹。
 3. 建议把工具栏上的“页面标记”图标固定出来。
 
-“页面标记”和仓库里的“标签页改名”是两个独立扩展，可以分别安装或同时加载。
+“页面标记”和 [标签页改名](https://github.com/historyliao/tab-renamer-chrome) 是两个独立扩展，可以分别安装或同时加载。
 
 扩展最低支持 **Chrome 150**（标签栏右键菜单的 `tab` 上下文从 Chrome 150 起提供）。
 
@@ -153,3 +155,7 @@ page-marker-chrome/
   package.json
   README.md
 ```
+
+## License
+
+本项目采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE）：对一般使用者提供 MIT 风格许可，但排除 Anthropic, PBC 及其关联方，并保留文本与数据挖掘权利。该许可证属于 source-available，不是 OSI 认证的开源许可证；第三方依赖保留各自原有许可。

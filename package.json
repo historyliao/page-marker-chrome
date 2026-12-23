@@ -9,5 +9,21 @@
   },
   "scripts": {
     "test": "node --test test/*.test.mjs"
-  }
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/historyliao/page-marker-chrome.git"
+  },
+  "homepage": "https://github.com/historyliao/page-marker-chrome#readme",
+  "bugs": {
+    "url": "https://github.com/historyliao/page-marker-chrome/issues"
+  },
+  "keywords": [
+    "chrome-extension",
+    "page-marker",
+    "bookmarks",
+    "productivity",
+    "browser-extension"
+  ]
 }
